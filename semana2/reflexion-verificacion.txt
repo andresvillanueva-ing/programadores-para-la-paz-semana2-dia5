@@ -1,14 +1,31 @@
 Reflexión de verificación responsable
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Andres Villanueva
+Fecha:19/06/2026
+Nombre de la rama:andres-villanueva
 
 Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
 
 1. ¿Por qué no se debe compartir cualquier información sin verificar?
+
+La principal razon para no compartir infomacion que no se verificacion es no 
+entrar en la desinformacion y no causar problemas a las personas que lean 
+esta informacion. 
+
 2. ¿Cómo ayuda la verificación responsable a proteger a una comunidad?
+
+Al verificar toda la infomracion antes de publicarla o decirla
+tenemos certeza de que es veridica y no causara daño o revuelo 
+en la comunidad.
+
 3. ¿Por qué la accesibilidad también es una forma de inclusión digital?
+
+En un punto donde no todos tienen la misma posibilidad de acceder a la informacion
+poder acceder a dicha infomacion es una forma de incluir a todas esas personas 
+qe por motivos de conectividad o de distancia no pueden informarse.
+
 4. ¿Qué relación tiene el formulario “Participa” con la participación ciudadana?
 
-Respuesta:
+el formulario incentiva la participacion cuidadana y recolota 
+informacion que ayuda a la comunidad.
+
